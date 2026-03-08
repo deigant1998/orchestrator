@@ -162,3 +162,16 @@ tests/
 source .venv/bin/activate
 pytest tests/ -v
 ```
+
+## UI + Tmux based workflow
+
+### Dashboard
+<img width="360" height="225" alt="image" src="https://github.com/user-attachments/assets/250998ab-0165-4aa6-be42-e4318cb0543a" />
+
+### Create a new session 
+<img width="360" height="225" alt="image" src="https://github.com/user-attachments/assets/56ccd9a4-ea5b-4d84-84e4-bf5f266edd89" />
+
+### Session Window
+<img width="360" height="225" alt="image" src="https://github.com/user-attachments/assets/6f000c8e-d6fe-40af-bead-6e221fa8fd89" />
+
+
