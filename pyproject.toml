@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "orchestrator"
+version = "0.1.0"
+description = "Claude Code Multi-Agent Manager"
+requires-python = ">=3.13"
+dependencies = [
+    "typer>=0.12",
+    "textual>=0.80",
+    "libtmux>=0.37",
+    "rich>=13.0",
+]
+
+[project.scripts]
+orc = "orchestrator.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/orchestrator"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
